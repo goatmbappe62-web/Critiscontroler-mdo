@@ -1,0 +1,6 @@
+{
+  "key.autototem.toggle": "Activar/desactivar AutoTotem",
+  "key.categories.autototem": "AutoTotem",
+  "message.autototem.enabled": "AutoTotem: ACTIVADO",
+  "message.autototem.disabled": "AutoTotem: DESACTIVADO"
+}
